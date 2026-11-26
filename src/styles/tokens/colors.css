@@ -1,0 +1,136 @@
+:root {
+
+  /* ---- Neutros: fundo, superfície e texto ----------------------------- */
+
+  --background: #F5F1E8; /* fundo mais distante - atrás de tudo */
+  --surface: #FFFDF8; /* fundo de card/painel - uma camada acima do background */
+  --surface-raised: #E5F0EF; /* fundo de modal/dropdown - uma camada ainda mais acima */
+  --on-surface: #20343A; /* texto principal sobre qualquer superfície neutra */
+  --on-surface-muted: #63767A; /* texto secundário - menor contraste */
+  --outline: #C7D2D0; /* bordas e divisores sutis */
+
+
+  /* ---- Cores de marca ("primitivas") ----------------------------------- */
+
+  --primary: #2F6F73; /* teal principal - ações e elementos de destaque */
+  --primary-pressed: #24565A; /* teal mais escuro - estado pressionado/hover */
+  --on-primary: #FFFFFF; /* cor do texto sobre a cor principal */
+  --secondary: #E4A853; /* âmbar - ações secundárias e elementos de apoio */
+  --secondary-pressed: #C78332;
+  --on-secondary: #20343A; /* cor do texto sobre a cor secundária */
+  --accent: #D96C4A; /* coral - badges e informações importantes */
+  --on-accent: #FFFFFF; /* cor do texto sobre o destaque */
+  --success: #4F8A68; /* verde - sucesso comunicado com uma cor positiva */
+  --on-success: #FFFFFF; /* cor do texto sobre sucesso */
+  --warning: #D99A3D; /* dourado - alertas e situações que exigem atenção */
+  --on-warning: #20343A; /* cor do texto sobre aviso */
+  --danger: #B84C4C; /* vermelho - erro e ações destrutivas */
+  --on-danger: #FFFFFF; /* cor do texto sobre erro */
+
+
+  /* ---- Tokens semânticos ----------------------------------------------- */
+
+  --text-heading: var(--on-surface); /* títulos principais */
+  --text-body: var(--on-surface); /* textos de conteúdo */
+  --text-muted: var(--on-surface-muted); /* textos secundários */
+  --text-inverse: #FFFFFF; /* texto claro sobre fundo escuro */
+  --text-link: var(--primary-pressed); /* links */
+  --text-link-hover: var(--primary); /* links ao passar o mouse */
+
+
+  /* ---- Superfícies ----------------------------------------------------- */
+
+  --surface-page: var(--background); /* superfície principal da página */
+  --surface-card: var(--surface); /* superfície dos cards */
+  --surface-raised-card: var(--surface-raised); /* cards elevados */
+  --surface-sunken: var(--background); /* área visualmente afundada */
+
+
+  /* ---- Superfícies por estado ------------------------------------------ */
+
+  --surface-primary: var(--primary); /* superfície principal */
+  --surface-secondary: var(--secondary); /* superfície secundária */
+  --surface-accent: var(--accent); /* superfície de destaque */
+  --surface-success: var(--success); /* superfície de sucesso */
+  --surface-warning: var(--warning); /* superfície de aviso */
+  --surface-danger: var(--danger); /* superfície de erro */
+
+
+  /* ---- Bordas ---------------------------------------------------------- */
+
+  --border-subtle: var(--outline); /* bordas sutis */
+  --border-default: var(--outline); /* bordas padrão */
+  --border-primary: var(--primary); /* borda principal */
+  --border-secondary: var(--secondary); /* borda secundária */
+  --border-accent: var(--accent); /* borda de destaque */
+  --border-success: var(--success); /* borda de sucesso */
+  --border-warning: var(--warning); /* borda de aviso */
+  --border-danger: var(--danger); /* borda de erro */
+
+
+  /* ---- Acentos --------------------------------------------------------- */
+
+  --accent-primary: var(--primary); /* acento principal */
+  --accent-primary-hover: var(--primary-pressed); /* acento principal no hover */
+  --accent-secondary: var(--secondary); /* acento secundário */
+  --accent-secondary-hover: var(--primary-pressed); /* acento secundário no hover */
+  --accent-default: var(--accent); /* acento padrão */
+
+
+  /* ---- Estados interativos --------------------------------------------- */
+
+  --hover-primary: var(--primary-pressed); /* estado hover principal */
+  --hover-secondary: var(--secondary); /* estado hover secundário */
+  --hover-accent: var(--accent); /* estado hover de destaque */
+  --active-primary: var(--primary-pressed); /* estado ativo principal */
+  --active-secondary: var(--secondary); /* estado ativo secundário */
+  --active-accent: var(--accent); /* estado ativo de destaque */
+
+
+  /* ---- Estados de formulário ------------------------------------------- */
+
+  --input-background: var(--surface); /* fundo dos campos de formulário */
+  --input-border: var(--outline); /* borda padrão dos campos */
+  --input-border-focus: var(--primary); /* borda dos campos em foco */
+  --input-text: var(--on-surface); /* texto dentro dos campos */
+  --input-placeholder: var(--on-surface-muted); /* texto de placeholder */
+  --input-error: var(--danger); /* campo com erro */
+  --input-success: var(--success); /* campo preenchido corretamente */
+
+
+  /* ---- Acessibilidade -------------------------------------------------- */
+
+  --focus-ring: var(--primary); /* indicador visual de foco */
+  --focus-ring-offset: var(--background); /* espaço entre foco e elemento */
+  --selection-background: var(--primary); /* fundo do texto selecionado */
+  --selection-text: var(--on-surface); /* texto selecionado */
+
+
+  /* ---- Estado desabilitado --------------------------------------------- */
+
+  --disabled: var(--on-surface-muted); /* cor geral de elementos desabilitados */
+  --disabled-background: var(--surface); /* fundo de elemento desabilitado */
+  --disabled-text: var(--on-surface-muted); /* texto de elemento desabilitado */
+  --disabled-border: var(--outline); /* borda de elemento desabilitado */
+
+
+  /* ---- Cores de texto por estado --------------------------------------- */
+
+  --text-success: var(--success); /* texto de sucesso */
+  --text-warning: var(--warning); /* texto de aviso */
+  --text-danger: var(--danger); /* texto de erro */
+  --text-accent: var(--accent); /* texto de destaque */
+
+
+  /* ---- Cores de ícones ------------------------------------------------- */
+
+  --icon-default: var(--on-surface); /* ícones padrão */
+  --icon-muted: var(--on-surface-muted); /* ícones secundários */
+  --icon-primary: var(--primary); /* ícones principais */
+  --icon-secondary: var(--secondary); /* ícones secundários */
+  --icon-accent: var(--accent); /* ícones de destaque */
+  --icon-success: var(--success); /* ícones de sucesso */
+  --icon-warning: var(--warning); /* ícones de aviso */
+  --icon-danger: var(--danger); /* ícones de erro */
+
+}
