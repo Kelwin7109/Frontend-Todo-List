@@ -9,6 +9,7 @@ import { DashboardPage } from '../pages/DashboardPage'
 import { LandingPage } from '../pages/LandingPage'
 import { LoginPage } from '../pages/LoginPage'
 import { RecuperarSenhaPage } from '../pages/RecuperarSenhaPage'
+import { RedefinirSenhaPage } from '../pages/RedefinirSenhaPage'
 import { RegisterPage } from '../pages/RegisterPage'
 import { TasksPage } from '../pages/TasksPage'
 
@@ -24,6 +25,7 @@ const routeConfig = [
       { path: '/login', element: <LoginPage /> },
       { path: '/register', element: <RegisterPage /> },
       { path: '/reset-password', element: <RecuperarSenhaPage /> },
+      { path: '/redefinir-senha', element: <RedefinirSenhaPage /> },
       { path: '*', element: <NotFoundPage /> },
     ],
   },

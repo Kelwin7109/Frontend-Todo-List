@@ -31,6 +31,26 @@ async function findCurrentUser() {
   return mapUser(await request('/usuarios/me'))
 }
 
-const userService = { verifyCredentials, create, findCurrentUser }
+async function requestPasswordReset(email) {
+  return request('/usuarios/esqueci-senha', {
+    method: 'POST',
+    body: { email },
+  })
+}
+
+async function resetPassword(token, newPassword) {
+  return request('/usuarios/redefinir-senha', {
+    method: 'POST',
+    body: { token, novaSenha: newPassword },
+  })
+}
+
+const userService = {
+  verifyCredentials,
+  create,
+  findCurrentUser,
+  requestPasswordReset,
+  resetPassword,
+}
 
 export { userService }

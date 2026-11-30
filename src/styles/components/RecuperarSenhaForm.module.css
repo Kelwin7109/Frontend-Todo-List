@@ -42,3 +42,9 @@
 .rodape a:hover {
   color: var(--text-link-hover);
 }
+
+.erroGeral {
+  color: var(--danger);
+  font-size: var(--text-sm);
+  margin: 0;
+}
