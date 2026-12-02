@@ -10,14 +10,13 @@
     --radius-pill: var(--radius-clay-full);
 
 
-    --shadow-clay-sm: -4px -4px -8px    rgba(255,255,255, 0.7), 4px 4px 8px     rgba(174,141,112, 0.25); 
-    --shadow-clay-md: -8px -8px -16px   rgba(255,255,255, 0.7), 8px 8px 16px    rgba(174,141,112, 0.25); 
-    --shadow-clay-lg: -12px -12px -32px rgba(255,255,255, 0.7), 12px 12px 32px  rgba(174,141,112, 0.25);   
-    
-    
---shadow-sm: var(----shadow-clay-sm);
---shadow-md: var(----shadow-clay-md);
---shadow-lg: var(----shadow-clay-lg);
+    --shadow-clay-sm: -4px -4px 8px rgba(255, 255, 255, 0.7), 4px 4px 8px rgba(174, 141, 112, 0.2);
+    --shadow-clay-md: -8px -8px 16px rgba(255, 255, 255, 0.7), 8px 8px 16px rgba(174, 141, 112, 0.2);
+    --shadow-clay-lg: -12px -12px 24px rgba(255, 255, 255, 0.7), 12px 12px 24px rgba(174, 141, 112, 0.2);
+    --shadow-sm: var(--shadow-clay-sm);
+    --shadow-md: var(--shadow-clay-md);
+    --shadow-lg: var(--shadow-clay-lg);
+    --shadow-pressed: inset 2px 2px 5px rgba(32, 52, 58, 0.18);
 
 --ease-standard: cubic-bezier(0.4,0,0.2,1);
 --ease-out: cubic-bezier(0.4,0,0.2,1);
@@ -26,16 +25,25 @@
 --duration-slow: 300ms;
 }
 * {box-sizing: border-box;}
-body {
-      background: var(--surface-page);
-      color: var(--text-link);
-      font-family: var(--font-body);
-      margin: 0;
+html,
+body,
+#root {
+    min-height: 100%;
 }
-a{
+
+body {
+    background: var(--surface-page);
+    color: var(--text-body);
+    font-family: var(--font-body);
+    margin: 0;
+}
+
+a {
     color: var(--text-link-hover);
     text-decoration: none;
     font-weight: var(--weight-semibold);
-
 }
-a:hover{color: var(--text-link-hover);}  
+
+a:hover {
+    color: var(--text-link-hover);
+}

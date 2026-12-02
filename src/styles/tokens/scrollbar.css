@@ -1,20 +1,23 @@
-*{
+* {
     scrollbar-width: thin;
-    scrollbar-color: var(--on-surface-muted);
+    scrollbar-color: var(--on-surface-muted) var(--surface);
 }
 
-*::-webkit-scrollbar{
+*::-webkit-scrollbar {
     width: var(--space-2);
     height: var(--space-2);
-
 }
 
-*::-webkit-scrollbar-track{
-    background: var(--on-surface-muted);
+*::-webkit-scrollbar-track {
+    background: var(--surface);
     border-radius: var(--radius-pill);
 }
 
-*::-webkit-scrollbar-thumb:hover{
+*::-webkit-scrollbar-thumb {
+    background: var(--outline);
+    border-radius: var(--radius-pill);
+}
+
+*::-webkit-scrollbar-thumb:hover {
     background: var(--on-surface);
-    
 }

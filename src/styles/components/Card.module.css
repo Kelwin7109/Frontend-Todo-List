@@ -1,9 +1,8 @@
 .card {
     background: var(--surface);
-    border: 1 solid var(--outline);
+    border: 1px solid var(--outline);
     border-radius: var(--radius-clay-lg);
     box-shadow: var(--shadow-lg);
     padding: var(--space-6);
-    margin-top: 20;
-  
+    margin-top: 20px;
 }

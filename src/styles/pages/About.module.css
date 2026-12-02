@@ -96,7 +96,7 @@
     text-align: center;
     padding: var(--space-4);
     background: var(--surface);
-    border: var(--outline);
+    border: 1px solid var(--outline);
     border-radius: var(--radius-clay-md);
 }
 

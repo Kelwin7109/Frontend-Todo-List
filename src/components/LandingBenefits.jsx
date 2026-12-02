@@ -18,7 +18,7 @@ function LandingBenefits() {
 
                     {BENEFIFICIOS.map((beneficio) => (
                         <li key={beneficio} className={styles.item}>
-                            <span className={styles.check} aria-hinden="true">
+                            <span className={styles.check} aria-hidden="true">
                                 <Check size={14} strokeWidth={3} />
                             </span>
                             {beneficio}

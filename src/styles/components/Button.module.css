@@ -9,10 +9,10 @@
     border-radius: var(--radius-clay-full);
     cursor: pointer;
     transition:
-
         box-shadow var(--duration-base) var(--ease-out),
         transform var(--duration-fast) var(--ease-out),
         background var(--duration-base) var(--ease-out),
+        color var(--duration-base) var(--ease-out);
 }
 .button:disabled {
     opacity: 0.5;
@@ -42,13 +42,14 @@
 }
 .secondary {
     background: var(--secondary);
-    color: var(--on-primary);
+    color: var(--on-secondary);
     box-shadow: var(--shadow-md);
 }
 .secondary:hover:not(:disabled) {
-    color: var(--secondary-pressed);
+    background: var(--secondary-pressed);
+    color: var(--on-secondary);
 }
-.secondary:active.primary:hover:not(:disabled) {
+.secondary:active:not(:disabled) {
     box-shadow: var(--shadow-pressed);
     transform: translateY(2px);
 }
