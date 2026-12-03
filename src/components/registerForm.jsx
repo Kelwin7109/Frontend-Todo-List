@@ -49,10 +49,10 @@ function RegisterForm() {
 
   return (
     <Card className={styles.card}>
-      <h1 className={styles.tittle}>Criar Conta</h1>
+      <h1 className={styles.titulo}>Criar Conta</h1>
 
       <form onSubmit={handleSubmit(onSubmit)}>
-        {registerError && <p className={styles.erro}>{registerError}</p>}
+        {registerError && <p className={styles.erroGeral}>{registerError}</p>}
 
         <Input
           label="Nome"
@@ -61,7 +61,7 @@ function RegisterForm() {
           autoComplete="name"
           {...register('name')}
         />
-        {errors.name && <p className={styles.erro}>{errors.name.message}</p>}
+        {errors.name && <p className={styles.erroGeral}>{errors.name.message}</p>}
 
         <Input
           label="Email"
@@ -70,7 +70,7 @@ function RegisterForm() {
           autoComplete="email"
           {...register('email')}
         />
-        {errors.email && <p className={styles.erro}>{errors.email.message}</p>}
+        {errors.email && <p className={styles.erroGeral}>{errors.email.message}</p>}
 
         <Input
           label="Senha"
@@ -79,7 +79,7 @@ function RegisterForm() {
           placeholder="••••••••"
           {...register('password')}
         />
-        {errors.password && <p className={styles.erro}>{errors.password.message}</p>}
+        {errors.password && <p className={styles.erroGeral}>{errors.password.message}</p>}
 
         <Input
           label="Confirme a Senha"
@@ -89,14 +89,14 @@ function RegisterForm() {
           {...register('confirmPassword')}
         />
         {errors.confirmPassword && (
-          <p className={styles.erro}>{errors.confirmPassword.message}</p>
+          <p className={styles.erroGeral}>{errors.confirmPassword.message}</p>
         )}
 
-        <div className={styles.termosContainer}>
-          <label className={styles.termosCampos}>
+        <div className={styles.termosCampo}>
+          <label className={styles.termos}>
             <input
               type="checkbox"
-              className={styles.Checkbox}
+              className={styles.checkbox}
               {...register('acceptTerms')}
             />
             <span>
@@ -113,7 +113,7 @@ function RegisterForm() {
           </label>
         </div>
         {errors.acceptTerms && (
-          <p className={styles.erro}>{errors.acceptTerms.message}</p>
+          <p className={styles.erroTermos}>{errors.acceptTerms.message}</p>
         )}
 
         <Button type="submit" disabled={isSubmitting}>

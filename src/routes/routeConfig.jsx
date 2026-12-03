@@ -1,7 +1,7 @@
 import { AuthenticatedLayout } from '../components/AuthenticatedLayout'
 import { NotFoundPage } from '../components/NotFoundPage'
 import { PublicLayout } from '../components/PublicLayout'
-import { RouteErrorBoundary } from '../components/RouteErrorBoundary'
+import { RouteErrorBoundary } from '../components/RouteErrorboundary'
 
 import { About } from '../pages/About'
 import { AnalyticsPage } from '../pages/AnalyticsPage'
